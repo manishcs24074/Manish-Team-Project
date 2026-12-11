@@ -1,4 +1,4 @@
-# Manish-Team-Project
+# MK-Team-Project
 Mini Project for Manish Practical
 #Project Title
 College Management System
