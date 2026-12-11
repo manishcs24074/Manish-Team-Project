@@ -26,7 +26,7 @@ It aims to manage student registration, attendance and examination records.
 - MySQL
 ## Modules
 1. Student Registration
-2. Attendance Management
+2. Attendance Managemen
 3. Examination Management
 4. User Login
 ## Branching Strategy
